@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#14281f"/>
+<g stroke="#6f9480" stroke-width="2"><line x1="40" y1="170" x2="760" y2="170"/><line x1="40" y1="205" x2="760" y2="205"/><line x1="40" y1="240" x2="760" y2="240"/><line x1="40" y1="275" x2="760" y2="275"/><line x1="40" y1="310" x2="760" y2="310"/></g>
+<g fill="#d9b27c"><ellipse cx="200" cy="275" rx="26" ry="19" transform="rotate(-20 200 275)"/><ellipse cx="400" cy="205" rx="26" ry="19" transform="rotate(-20 400 205)"/><ellipse cx="600" cy="310" rx="26" ry="19" transform="rotate(-20 600 310)"/></g>
+<g stroke="#d9b27c" stroke-width="5"><line x1="223" y1="268" x2="223" y2="130"/><line x1="423" y1="198" x2="423" y2="70"/><line x1="623" y1="303" x2="623" y2="165"/></g>
+<text x="400" y="440" font-size="64" text-anchor="middle" fill="#f5eee3" font-family="Georgia,serif" font-style="italic">Музыка</text>
+</svg>
